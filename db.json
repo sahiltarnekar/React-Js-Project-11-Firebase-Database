@@ -1,0 +1,37 @@
+{
+  "book": [
+    {
+      "id": "df7e",
+      "title": "adasd",
+      "author": "chirag das",
+      "isbn": "7894561230321",
+      "publicationYear": "1985",
+      "genre": "science-fiction",
+      "description": "sdasdasd",
+      "price": "96",
+      "inStock": true
+    },
+    {
+      "id": "860a",
+      "title": "vifghfg",
+      "author": "gfgfghfg",
+      "isbn": "7894561230123",
+      "publicationYear": "1958",
+      "genre": "fantasy",
+      "description": "fyfyfhtfh",
+      "price": "26",
+      "inStock": true
+    },
+    {
+      "id": "31f1",
+      "title": "bhhb",
+      "author": "chirag das",
+      "isbn": "7984563210321",
+      "publicationYear": "2025",
+      "genre": "science-fiction",
+      "description": "fhggggf",
+      "price": "95",
+      "inStock": true
+    }
+  ]
+}
